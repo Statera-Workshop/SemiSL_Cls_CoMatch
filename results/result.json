@@ -1,0 +1,17 @@
+{
+ "name": "semi_comatch",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.9113,
+ "chance": 0.8637,
+ "first10_loss": 3.57063,
+ "last10_loss": 2.38931,
+ "gpu_h": 0.118,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 17:01",
+ "notes": "CoMatch (Li et al. 2021): FixMatch (tau 0.95) + 64-d embedding head, memory-smoothed pseudo-labels (alpha 0.9, queue 2560), pseudo-label graph (threshold 0.8) supervising the embedding graph (contrastive weight 1, temperature 0.2); 4000 steps; seed 777"
+}
